@@ -1,6 +1,6 @@
 #!/bin/bash
 
-CURRENT_VERSION="20261022"
+CURRENT_VERSION="20261120"
 
 docker build --pull --no-cache -t aauren/netcat:${CURRENT_VERSION} -t aauren/netcat:latest . || exit 1
 
