@@ -1,6 +1,6 @@
 #!/bin/bash
 
-CURRENT_VERSION="20261022"
+CURRENT_VERSION="20261120"
 
 docker build --pull --no-cache -t aauren/incron:${CURRENT_VERSION} -t aauren/incron:latest . || exit 1
 
